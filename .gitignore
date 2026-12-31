@@ -1,0 +1,7 @@
+*.o
+*.obj
+*.efi
+*.bin
+*.log
+.DS_Store
+__pycache__/

@@ -1,0 +1,15 @@
+export XNU_SRC=/home/user/work/ios-s8/xnu
+export XNUDEPS=/home/user/work/ios-s8/deps
+export DARWIN_SDK=/home/user/work/sdks/iPhoneOS16.5.sdk
+export XNU_CLANG_DIR=/home/user/work/toolchain/LLVM-19.1.7-Linux-X64/bin
+export LD_LIBRARY_PATH=/home/user/work/toolchain/shimlib
+export XNU_SDK_PATH=$XNUDEPS/sdk/iPhoneOS16.5.xnu.sdk
+export XNU_PLATFORM_PATH=$XNUDEPS/sdk/Platforms/iPhoneOS.platform
+export XNU_ARCH=arm64
+export XNU_CPU_FLAGS=
+export XNU_SDK_VERSION=16.5
+export KERNEL_CONFIG=DEVELOPMENT
+export MACHINE_CONFIG=DREAMQLTE
+export ARCH_CONFIG=ARM64
+export UPSTREAM_TAG=xnu-8796.141.3
+export PATH="$XNUDEPS/host/bin:/home/user/local/bin:$XNU_CLANG_DIR:$PATH"
